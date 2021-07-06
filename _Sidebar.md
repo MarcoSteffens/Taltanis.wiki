@@ -1,4 +1,7 @@
-# test
-testtest
-## testtesttest
-bla bla
+# Realweltliches
+* Mitarbeit
+* Lizenzrechtliches
+* Monetarisierung
+# Konzepte
+* Spielwelt
+* Charakter
