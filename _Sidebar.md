@@ -1,5 +1,5 @@
 # Realweltliches
-* [Der Name 'Taltanis'](Der Name Taltanis.md)
+* [[Der Name 'Taltanis']]
 * Mitarbeit
 * Lizenzrechtliches
 * Monetarisierung
