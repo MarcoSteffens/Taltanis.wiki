@@ -1,1 +1,1 @@
-Welcome to the Taltanis wiki!
+Welcome to the Tartanis wiki!
