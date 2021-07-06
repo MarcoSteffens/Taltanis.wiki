@@ -1,5 +1,3 @@
-# Der Name 'Taltanis'
-
 Den Namen 'Taltanis' habe ich Artikeln der Zeitschrift ZauberZeit entnommen. (Erstmals erwähnt in Ausgabe 24, erschienen im Citadel Verlag im Jahr 1990.) In dieser Zeitschrift wurde damit ein Kontinent benannt, der für eine offene Spielewelt verwendet werden sollte. Nach dem ersten Artikel erschienen noch weitere, in denen verschiedene Aspekte dieses Kontinents beschrieben wurden. Ein Abenteuer für Pencil- & Paper-Rollenspiele, das auf Taltanis spielte, gab es meiner Erinnerung nach auch. Die Zeitschrift wurde im Jahr 1993 eingestellt und von der Zeitschrift Nautilus beerbt, in der ebenfalls Artikel zu Taltanis veröffentlicht wurden. Möglicherweise zuletzt in der Nautilus 22 im Jahr 2004. Die Zeitschrift Nautilus wurde im Jahr 2016 eingestellt.
 
 Ich habe den 'Taltanis' gegooglet, aber außer in den Inhaltsangaben der genannten Zeitschriften keinen Verweis darauf gefunden. Ich habe mir den Namen deshalb ausgeliehen, schlicht weil er mir immer gefallen hat und mir auch kein besserer eingefallen ist bisher. Sollte es da noch einen Rechteinhaber geben, würde ich mich über eine kurze Nachricht freuen.
